@@ -1,0 +1,7 @@
+services:
+  web:
+    build: .
+    container_name: hello-i-am-here
+    ports:
+      - "7878:80"
+    restart: unless-stopped
